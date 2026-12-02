@@ -1,0 +1,55 @@
+
+==========================================
+   WELCOME TO PATIENT MANAGEMENT SYSTEM     
+============================================
+
+  [!] No existing data file found. Starting with an empty patient list.
+
+  [!] No existing data file found. Starting with an empty doctor list.
+
+  [!] No existing data file found. Starting with an empty appointment list.
+
+  [!] No existing data file found. Starting with an empty prescription list.
+
+  [!] Error opening file for reading!
+
+-----------------------------------------
+             MAIN MENU                     
+-------------------------------------------
+  [1] Add Patient                          
+  [2] View All Patients                    
+  [3] Search Patient by ID                 
+  [4] Search Patient by Name               
+  [5] Update Patient                       
+  [6] Delete Patient                       
+  [7] Add Doctor                           
+  [8] View All Doctors                     
+  [9] Search Doctor by ID                  
+  [10] Search Doctor by Name               
+  [11] Update Doctor                       
+  [12] Delete Doctor                       
+  [13] Create Appointment                  
+  [14] View All Appointments               
+  [15] Create Prescription                 
+  [16] View All Prescriptions              
+  [17] View Patient History                
+  [18] View Doctor's Dashboard             
+  [19] View Patient link with Doctors      
+  [20] Generate Bill                       
+  [21] View All Bills                      
+  [22] View total revenue                  
+  [23] Search Bill by ID                   
+  [0] Exit                                 
+-------------------------------------------
+  Enter your choice: 
+  [✓] Patients saved to file successfully!
+
+  [✓] Doctors saved to file successfully!
+
+  [✓] Appointments saved to file successfully!
+
+  [✓] Prescriptions saved to file successfully!
+
+  [✓] Bills saved to file successfully!
+
+  Exiting... Goodbye!
