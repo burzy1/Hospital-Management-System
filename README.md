@@ -1,6 +1,6 @@
 # Hospital Management System (C++)
 
-Academic console application demonstrating modular object-oriented hospital administration.
+Modular C++ academic hospital application covering patient and doctor records, appointments, prescriptions and billing.
 
 ![Language](https://img.shields.io/badge/Project-C%2B%2B-2563eb) ![Scope](https://img.shields.io/badge/Scope-Academic%20project-64748b)
 
@@ -27,7 +27,7 @@ flowchart TD
 Clone the repository and open its root in a terminal. Windows commands below assume Python, Node.js or a GCC C++ compiler is available as appropriate.
 
 ```powershell
-git clone https://github.com/burhanahmad878/Hospital-Management-System.git
+git clone https://github.com/burzy1/Hospital-Management-System.git
 cd Hospital-Management-System
 cd Hospital-Management-System
 g++ -std=c++17 *.cpp -o hospital.exe
@@ -51,7 +51,7 @@ Academic project, not clinical software. Cases 21–23 currently fall through in
 
 ## Author
 
-[Burhan Ahmad](https://github.com/burhanahmad878) — Software Engineering student.
+[Burhan Ahmad](https://github.com/burzy1) — Software Engineering student.
 
 ## License
 
@@ -71,5 +71,5 @@ Actual execution output rendered as a terminal-style image. See [raw output](doc
 
 Statistics are refreshed weekly using GitHub repository data and default-branch commit history. Language percentages are based on GitHub-reported bytes; activity includes documentation changes and excludes automated analytics refresh commits. These are activity metrics, not code coverage or production-readiness scores.
 
-[View repository activity](https://github.com/burhanahmad878/Hospital-Management-System/graphs/commit-activity) | [Refresh workflow](https://github.com/burhanahmad878/Hospital-Management-System/actions/workflows/project-insights.yml)
+[View repository activity](https://github.com/burzy1/Hospital-Management-System/graphs/commit-activity) | [Refresh workflow](https://github.com/burzy1/Hospital-Management-System/actions/workflows/project-insights.yml)
 <!-- project-insights:end -->
